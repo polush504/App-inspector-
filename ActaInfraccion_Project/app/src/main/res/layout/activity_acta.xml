@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/scrollRoot" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:text="Acta de Infracción" android:textSize="24sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnSelectInspector" android:layout_width="match_parent" android:layout_height="48dp" android:text="Seleccionar Inspector"/>
+        <EditText android:id="@+id/etInspectorName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre Inspector" android:enabled="false"/>
+        <EditText android:id="@+id/etInspectorDni" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="DNI" android:enabled="false"/>
+        <ImageView android:id="@+id/ivInspectorSignature" android:layout_width="120dp" android:layout_height="80dp" />
+        <TextView android:text="Datos del Infractor" android:textStyle="bold" android:layout_marginTop="12dp"/>
+        <EditText android:id="@+id/etNombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Apellido y Nombre"/>
+        <EditText android:id="@+id/etDni" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="D.N.I."/>
+        <EditText android:id="@+id/etEmpresa" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Empresa / Coto"/>
+        <EditText android:id="@+id/etCiudad" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Ciudad"/>
+        <EditText android:id="@+id/etDomicilio" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Domicilio"/>
+        <EditText android:id="@+id/etTelefono" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Teléfono"/>
+        <EditText android:id="@+id/etEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Correo electrónico"/>
+        <com.example.actainfraccion.SignaturePadView android:id="@+id/signaturePad" android:layout_width="match_parent" android:layout_height="200dp" android:layout_marginTop="8dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+            <Button android:id="@+id/btnGuardar" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="Guardar localmente" />
+            <Button android:id="@+id/btnGenerarPdf" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="Generar PDF" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp">
+            <Button android:id="@+id/btnEnviarMail" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="Enviar por correo" />
+            <Button android:id="@+id/btnImprimir" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="Imprimir Bluetooth" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
